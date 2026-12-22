@@ -1,0 +1,1 @@
+This small project is about Hospital emergency rooms system, that handle two distinct patient flows simultaneously—critical trauma cases that require immediate care regardless of arrival time, and routine walk-in patients seen on a first-come, first-served basis. Mistakes in discharging patients also require an instant rollback mechanism.
